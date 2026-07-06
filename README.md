@@ -66,7 +66,7 @@ I started my career in **QA automation**, which shaped an approach to software t
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat&logo=cypress&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white)
 ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat&logo=junit5&logoColor=white)
-![Vitest](https://img.shields.io/badge/vitets-blue?style=flat&logoColor=white)
+![Vitest](https://img.shields.io/badge/vitest-blue?style=flat&logoColor=white)
 
 ---
 
