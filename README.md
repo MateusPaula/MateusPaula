@@ -19,8 +19,8 @@ Full-Stack Software Engineer with **5+ years of experience** designing and shipp
 
 I started my career in **QA automation**, which shaped an approach to software that values both innovation and reliability. Today I focus on modernizing legacy systems, implementing DevOps practices, and delivering high-performance applications.
 
-- 🔭 Currently a **Mid-Level Software Engineer at Firmly**, building e-commerce solutions that serve thousands of online stores
-- 🌱 Pursuing a **Postgraduate Degree in Full-Stack Development** at Rocketseat
+- 🔭 Currently a **Software Engineer at Firmly**, building e-commerce solutions that serve thousands of online stores
+- 🌱 Finished my **Postgraduate Degree in Full-Stack Development** at Rocketseat
 - 💬 Ask me about JavaScript/TypeScript, testing, and cloud infrastructure
 - 🌎 Portuguese (native) · English (advanced, professional working proficiency)
 
